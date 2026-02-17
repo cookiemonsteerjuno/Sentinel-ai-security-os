@@ -1,0 +1,11 @@
+{
+  "name": "Sentinel AI Security OS",
+  "short_name": "Sentinel",
+  "description": "High-security isolation system with Admin Privileges and Full File Access simulation.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "display": "standalone",
+  "orientation": "portrait"
+}
